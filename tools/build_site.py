@@ -157,6 +157,12 @@ BLURB = {
         "A dark open dial with faint bridge rings and blue hands.",
     "ling-3.0-flash-ad-iq3_m/unique":
         "A starfield dial with gold hands and a dotted orbit round the centre.",
+    "inkling-2-mini/hamilton":
+        "A cream dress dial with gold batons, serif cardinals, sword hands and a red seconds hand.",
+    "inkling-2-mini/skeleton":
+        "A charcoal dial with four gold jewel studs and silver sword hands.",
+    "inkling-2-mini/unique":
+        "Aura: a navy starfield dial where an orange planet rides the seconds hand round a thin orbit ring.",
 }
 
 
