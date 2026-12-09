@@ -163,6 +163,36 @@ BLURB = {
         "A charcoal dial with four gold jewel studs and silver sword hands.",
     "inkling-2-mini/unique":
         "Aura: a navy starfield dial where an orange planet rides the seconds hand round a thin orbit ring.",
+    "nemotron-3.5-bolt/hamilton":
+        "A cream dial in a gold case with a Roman XII, bold batons, a date window at 3 and a red seconds hand.",
+    "nemotron-3.5-bolt/skeleton":
+        "A gold sunburst gear floating open on the backdrop, with a pendulum above and dark hands that read faintly.",
+    "nemotron-3.5-bolt/unique":
+        "A nebula dial: scattered stars inside a blue ring, with yellow, cyan and magenta hands round a violet hub.",
+    "qwen4-35b-a3b/khaki-field":
+        "A Hamilton Khaki Field style tool watch: dark mottled dial, cream Arabic numerals and a date window at 3 in a steel case.",
+    "qwen4-35b-a3b/skeleton-bridge":
+        "An openworked movement: brass and steel wheels, a balance on its own bridge, and slim sword hands over a black chapter ring.",
+    "qwen4-35b-a3b/koi-pond":
+        "A stone-rimmed pond where a kohaku koi swims the hour, a gold ogon the minute and a sanke the second, among lily pads and a lotus.",
+    "kolibri-1/hamilton":
+        "A charcoal dial with bold white Arabic numerals, longer five-minute ticks, and a yellow hour hand, white minute hand and red seconds hand.",
+    "kolibri-1/skeleton":
+        "A gold-ringed open dial with three spread-out gold and grey gears behind yellow, white and red hands.",
+    "kolibri-1/unique":
+        "A purple face in a gold ring where a translucent blue arc fills clockwise with the minutes, with a gold hour hand and an orange seconds dot.",
+    "qwen4-35b-a3b-strata/hamilton":
+        "A Hamilton field watch: black dial, cream 12, 3, 9 and 6, AUTOMATIC under the hub, an orange seconds hand and a steel case with crown.",
+    "qwen4-35b-a3b-strata/skeleton":
+        "An open movement with a brass mainspring barrel, ruby-jewelled wheels and a long steel bridge, under bright blue hands.",
+    "qwen4-35b-a3b-strata/comet":
+        "Comet Chronometer: a deep-space dial with aurora bands, gold hour and ice-blue minute comets with tails, and a shooting-star seconds hand.",
+    "ling-3.2-air/hamilton":
+        "A cream dress dial in a gold-and-steel case with Roman numerals, AUTOMATIC and SWISS MADE, and a small seconds dial at 6.",
+    "ling-3.2-air/skeleton":
+        "A black dial marked SKELETON and 21 JEWELS, its gold and steel gear train on a bridge behind gold and blue hands.",
+    "ling-3.2-air/unique":
+        "Aurora Orrery: orbit rings round a glowing sun, where Mars is the hour, Earth the minute and the Moon the second.",
 }
 
 
