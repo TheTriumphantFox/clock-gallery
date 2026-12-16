@@ -1,6 +1,6 @@
 # Clock Gallery
 
-115 analogue clock faces, each one a Lua/Cairo program that
+121 analogue clock faces, each one a Lua/Cairo program that
 [Conky](https://github.com/brndnmtthws/conky) draws on a Linux desktop. This
 site is the **screenshots only** — the clock source lives elsewhere and is not
 published here.
@@ -11,7 +11,7 @@ screen, with no window manager, compositor or screen capture in the loop. That
 is why the hands, gears and moon phases come out crisp rather than as a
 photograph of a monitor.
 
-- 115 dials, 33 makers, one page
+- 121 dials, 35 makers, one page
 - 9 of them **co-authored** — Claude Opus 5.5 planned them, Qwen3.8 Flash-Next IQ3_S wrote the
   code — given their own section and a credit line on every card
 - a section on the **`/clock` skill** that produced most of them
@@ -40,6 +40,15 @@ own section at the top of the page, in three sets, with the plan file named besi
 `PLAN-opus-5.5-2026-10-18.md`, `PLAN-opus-5.5-2026-10-18-set2.md` and
 `PLAN-opus-5.5-2026-10-21-astral.md`. The credit data lives in `PLANERS` in
 `tools/build_site.py`.
+
+## Two models on one `/clock` run
+
+Two sets from 2026-12-15 are `/clock` runs that Claude Opus 5.5 did together with Qwen4 35B-A3B,
+a local model. In `claude-opus-5.5-with-qwen4` they worked as a pair: Opus led and drew the
+clocks, Qwen4 wrote the skeleton's gear mathematics and sent patches. In
+`claude-opus-5.5-qwen4-agree` they signed one plan first, then Opus wrote the code and Qwen4
+reviewed it. Each counts as its own maker, and the note under its heading (`GROUP_NOTE` in
+`tools/build_site.py`) says who did what.
 
 ## The dials
 

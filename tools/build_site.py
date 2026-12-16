@@ -193,6 +193,30 @@ BLURB = {
         "A black dial marked SKELETON and 21 JEWELS, its gold and steel gear train on a bridge behind gold and blue hands.",
     "ling-3.2-air/unique":
         "Aurora Orrery: orbit rings round a glowing sun, where Mars is the hour, Earth the minute and the Moon the second.",
+    "claude-opus-5.5-with-qwen4/field":
+        "A Hamilton Khaki Field style watch on an olive canvas strap: matte black dial, cream numerals, an inner 24-hour ring and lume-filled syringe hands.",
+    "claude-opus-5.5-with-qwen4/skeleton":
+        "A gilt and copper going train behind a Roman chapter ring. Every wheel turns by its tooth count, at two beats a second, with small seconds on the fourth wheel.",
+    "claude-opus-5.5-with-qwen4/lodestone":
+        "The hands are two bar magnets. Iron filings and twelve compasses line up with their computed field, and a steel ball rolls round for the seconds.",
+    "claude-opus-5.5-qwen4-agree/railroad-992b":
+        "A Hamilton 992B style railroad pocket watch: white sunk dial, heavy black numerals, red five-minute marks, blued hands and small seconds at 6.",
+    "claude-opus-5.5-qwen4-agree/running-train":
+        "A skeleton with pierced bridges and ruby jewels over a going train computed from its tooth counts, beating five times a second.",
+    "claude-opus-5.5-qwen4-agree/helianthus-720":
+        "A sunflower with one seed for each minute of the half day, ripening from the rim inward. A bee carries the seconds by day, a firefly by night.",
+}
+
+# How a set was made, shown under its heading, where the folder name alone
+# does not say who did what.
+GROUP_NOTE = {
+    "claude-opus-5.5-with-qwen4":
+        "A /clock run on 2026-12-15 with two models working as a pair. Claude Opus 5.5 led and "
+        "drew the clocks; Qwen4 35B-A3B, running locally, wrote the skeleton's gear mathematics "
+        "and sent patches.",
+    "claude-opus-5.5-qwen4-agree":
+        "A second /clock run on 2026-12-15. Claude Opus 5.5 and Qwen4 35B-A3B first agreed "
+        "and signed one plan; Opus then wrote the code and Qwen4 reviewed it.",
 }
 
 
@@ -327,6 +351,8 @@ def main() -> None:
             f'<span class="model-name">{html.escape(model)}</span>'
             f'{extra}<span class="model-n">{len(items)}</span></h2>'
         )
+        if model in GROUP_NOTE:
+            head += f'\n    <p class="setnote">{html.escape(GROUP_NOTE[model])}</p>'
         tiles = [card(r) for r in items]
         cards.append(f'  <section class="group" data-model="{html.escape(model)}">\n'
                      f'    {head}\n    <div class="grid">\n' + "\n".join(tiles) +
