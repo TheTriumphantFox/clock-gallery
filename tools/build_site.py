@@ -205,6 +205,24 @@ BLURB = {
         "A skeleton with pierced bridges and ruby jewels over a going train computed from its tooth counts, beating five times a second.",
     "claude-opus-5.5-qwen4-agree/helianthus-720":
         "A sunflower with one seed for each minute of the half day, ripening from the rim inward. A bee carries the seconds by day, a firefly by night.",
+    "qwen4-35b-a3b-ling/conky-hamilton":
+        "A steel field watch: big cream numerals on black, a railroad minute track and an orange seconds hand.",
+    "qwen4-35b-a3b-ling/conky-skeleton":
+        "A see-through movement of gilt wheels and dark bridges inside a steel chapter ring, under blued hands.",
+    "qwen4-35b-a3b-ling/conky-orrery":
+        "Planets for hands on a sky-blue dial, a comet for the seconds and the moon's phase at the centre.",
+    "mistral-5-nano/hamilton-original":
+        "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
+    "mistral-5-nano/skeleton-original":
+        "A dark open dial with brass and steel wheels turning on their bridges, signed Calibre 03.",
+    "mistral-5-nano/aurora-original":
+        "A neon hexagon with crossing orbits, Roman quarters and comet-bright hands.",
+    "muse-glimmer-1.5-30b/hamilton-field":
+        "A Khaki Field style watch: olive dial, cream batons, syringe hands, a red seconds needle and a date at 3.",
+    "muse-glimmer-1.5-30b/skeleton-works":
+        "An open movement with blued, steel and gilt wheels, ruby jewels, a small seconds dial and a balance.",
+    "muse-glimmer-1.5-30b/orbitale-lunar":
+        "No numerals: star hour markers joined by constellation lines, the sun and moon on a 24-hour orbit, and the live moon phase at the centre.",
 }
 
 # How a set was made, shown under its heading, where the folder name alone
@@ -217,6 +235,10 @@ GROUP_NOTE = {
     "claude-opus-5.5-qwen4-agree":
         "A second /clock run on 2026-12-15. Claude Opus 5.5 and Qwen4 35B-A3B first agreed "
         "and signed one plan; Opus then wrote the code and Qwen4 reviewed it.",
+    "qwen4-35b-a3b-ling":
+        "A /clock run on 2026-12-18 with two local models. Qwen4 35B-A3B led and wrote every file; "
+        "Ling-3.2-air was a read-only guest that reviewed the work, and the two agreed each clock "
+        "before it was built.",
 }
 
 

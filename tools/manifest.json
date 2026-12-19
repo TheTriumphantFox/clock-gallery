@@ -119,5 +119,14 @@
 {"id":"qwen3.8-flash-next-iq3s/vantage-field","name":"Vantage Field","blurb":"vantage-field.lua","file":"qwen3.8-flash-next-iq3s__vantage-field.png"},
 {"id":"qwen3.8-flash-next-iq3s/vantage-skeleton","name":"Vantage Skeleton","blurb":"vantage-skeleton.lua","file":"qwen3.8-flash-next-iq3s__vantage-skeleton.png"},
 {"id":"qwen3.8-flash-next-iq3s/ventura-shield","name":"Ventura Shield","blurb":"Ventura Shield — Conky clock","file":"qwen3.8-flash-next-iq3s__ventura-shield.png"},
-{"id":"unknown/boron-dial","name":"Boron","blurb":"The teal dial from the system-monitor panels","file":"unknown__boron-dial.png"}
+{"id":"unknown/boron-dial","name":"Boron","blurb":"The teal dial from the system-monitor panels","file":"unknown__boron-dial.png"},
+{"id":"mistral-5-nano/aurora-original","name":"Aurora","blurb":"a one-of-a-kind orbital clock, drawn from…","file":"mistral-5-nano__aurora-original.png"},
+{"id":"mistral-5-nano/hamilton-original","name":"Hamilton","blurb":"Hamilton-inspired railroad clock, drawn…","file":"mistral-5-nano__hamilton-original.png"},
+{"id":"mistral-5-nano/skeleton-original","name":"Skeleton","blurb":"Skeleton clock: an original open-worked…","file":"mistral-5-nano__skeleton-original.png"},
+{"id":"muse-glimmer-1.5-30b/hamilton-field","name":"Hamilton Field","blurb":"a khaki-field-style analog watch face, drawn","file":"muse-glimmer-1.5-30b__hamilton-field.png"},
+{"id":"muse-glimmer-1.5-30b/orbitale-lunar","name":"Orbitale Lunar","blurb":"a one-of-a-kind \"lunar orbital\" clock.","file":"muse-glimmer-1.5-30b__orbitale-lunar.png"},
+{"id":"muse-glimmer-1.5-30b/skeleton-works","name":"Skeleton Works","blurb":"an openworked (\"skeleton\") watch: no dial…","file":"muse-glimmer-1.5-30b__skeleton-works.png"},
+{"id":"qwen4-35b-a3b-ling/conky-hamilton","name":"Hamilton Field","blurb":"hamilton.lua","file":"qwen4-35b-a3b-ling__conky-hamilton.png"},
+{"id":"qwen4-35b-a3b-ling/conky-orrery","name":"Orrery","blurb":"orrery.lua","file":"qwen4-35b-a3b-ling__conky-orrery.png"},
+{"id":"qwen4-35b-a3b-ling/conky-skeleton","name":"Skeleton","blurb":"skeleton.lua","file":"qwen4-35b-a3b-ling__conky-skeleton.png"}
 ]
