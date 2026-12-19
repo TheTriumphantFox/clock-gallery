@@ -211,6 +211,12 @@ BLURB = {
         "A see-through movement of gilt wheels and dark bridges inside a steel chapter ring, under blued hands.",
     "qwen4-35b-a3b-ling/conky-orrery":
         "Planets for hands on a sky-blue dial, a comet for the seconds and the moon's phase at the centre.",
+    "qwen4-35b-a3b-nano/hamilton":
+        "A cream railroad dress watch: applied batons instead of numerals, blued hands and small seconds at 6.",
+    "qwen4-35b-a3b-nano/skeleton":
+        "Gilt and steel wheels and a balance on a dark open dial, under braced outline hands and a red seconds hand.",
+    "qwen4-35b-a3b-nano/loom":
+        "No hands: three ribbons sweep round from 12 for the hours, minutes and seconds, over sixty radial threads with a knot at the centre.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -239,6 +245,10 @@ GROUP_NOTE = {
         "A /clock run on 2026-12-18 with two local models. Qwen4 35B-A3B led and wrote every file; "
         "Ling-3.2-air was a read-only guest that reviewed the work, and the two agreed each clock "
         "before it was built.",
+    "qwen4-35b-a3b-nano":
+        "A second /clock run with two local models, on 2026-12-19. Qwen4 35B-A3B and Mistral 5 Nano "
+        "agreed and signed one plan, in which Nano's critique replaced Qwen4's first idea for the "
+        "third clock; Qwen4 then wrote every file.",
 }
 
 

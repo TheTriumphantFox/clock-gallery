@@ -128,5 +128,8 @@
 {"id":"muse-glimmer-1.5-30b/skeleton-works","name":"Skeleton Works","blurb":"an openworked (\"skeleton\") watch: no dial…","file":"muse-glimmer-1.5-30b__skeleton-works.png"},
 {"id":"qwen4-35b-a3b-ling/conky-hamilton","name":"Hamilton Field","blurb":"hamilton.lua","file":"qwen4-35b-a3b-ling__conky-hamilton.png"},
 {"id":"qwen4-35b-a3b-ling/conky-orrery","name":"Orrery","blurb":"orrery.lua","file":"qwen4-35b-a3b-ling__conky-orrery.png"},
-{"id":"qwen4-35b-a3b-ling/conky-skeleton","name":"Skeleton","blurb":"skeleton.lua","file":"qwen4-35b-a3b-ling__conky-skeleton.png"}
+{"id":"qwen4-35b-a3b-ling/conky-skeleton","name":"Skeleton","blurb":"skeleton.lua","file":"qwen4-35b-a3b-ling__conky-skeleton.png"},
+{"id":"qwen4-35b-a3b-nano/hamilton","name":"Hamilton","blurb":"Hamilton railroad dress watch, Conky/Cairo.","file":"qwen4-35b-a3b-nano__hamilton.png"},
+{"id":"qwen4-35b-a3b-nano/skeleton","name":"Skeleton","blurb":"Skeleton watch: openworked gear train with…","file":"qwen4-35b-a3b-nano__skeleton.png"},
+{"id":"qwen4-35b-a3b-nano/loom","name":"Chromatic Loom","blurb":"Chromatic Loom: woven radial clock, no…","file":"qwen4-35b-a3b-nano__loom.png"}
 ]
