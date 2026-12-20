@@ -131,5 +131,8 @@
 {"id":"qwen4-35b-a3b-ling/conky-skeleton","name":"Skeleton","blurb":"skeleton.lua","file":"qwen4-35b-a3b-ling__conky-skeleton.png"},
 {"id":"qwen4-35b-a3b-nano/hamilton","name":"Hamilton","blurb":"Hamilton railroad dress watch, Conky/Cairo.","file":"qwen4-35b-a3b-nano__hamilton.png"},
 {"id":"qwen4-35b-a3b-nano/skeleton","name":"Skeleton","blurb":"Skeleton watch: openworked gear train with…","file":"qwen4-35b-a3b-nano__skeleton.png"},
-{"id":"qwen4-35b-a3b-nano/loom","name":"Chromatic Loom","blurb":"Chromatic Loom: woven radial clock, no…","file":"qwen4-35b-a3b-nano__loom.png"}
+{"id":"qwen4-35b-a3b-nano/loom","name":"Chromatic Loom","blurb":"Chromatic Loom: woven radial clock, no…","file":"qwen4-35b-a3b-nano__loom.png"},
+{"id":"claude-opus-5.5-qwen4-agree-2/hamilton","name":"Hamilton","blurb":"Khaki field watch on a canvas strap.","file":"claude-opus-5.5-qwen4-agree-2__hamilton.png"},
+{"id":"claude-opus-5.5-qwen4-agree-2/skeleton","name":"Skeleton","blurb":"Twin barrels and a full going train.","file":"claude-opus-5.5-qwen4-agree-2__skeleton.png"},
+{"id":"claude-opus-5.5-qwen4-agree-2/unique","name":"Umbra","blurb":"A shadow orrery with no hands.","file":"claude-opus-5.5-qwen4-agree-2__unique.png"}
 ]

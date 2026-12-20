@@ -217,6 +217,12 @@ BLURB = {
         "Gilt and steel wheels and a balance on a dark open dial, under braced outline hands and a red seconds hand.",
     "qwen4-35b-a3b-nano/loom":
         "No hands: three ribbons sweep round from 12 for the hours, minutes and seconds, over sixty radial threads with a knot at the centre.",
+    "claude-opus-5.5-qwen4-agree-2/hamilton":
+        "A brushed-steel field watch on an olive canvas strap: big cream numerals, a 13 to 24 inner track, sword hands and the date at 4:30.",
+    "claude-opus-5.5-qwen4-agree-2/skeleton":
+        "No dial: twin mainspring barrels, a going train with pinions, a pallet fork and a gold balance with a breathing hairspring, under blued hands.",
+    "claude-opus-5.5-qwen4-agree-2/unique":
+        "No hands: two planets circle the sun and the shadows they cast outward tell the hour and minute. A comet keeps the seconds, the moon's phase sits at 6.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -249,6 +255,10 @@ GROUP_NOTE = {
         "A second /clock run with two local models, on 2026-12-19. Qwen4 35B-A3B and Mistral 5 Nano "
         "agreed and signed one plan, in which Nano's critique replaced Qwen4's first idea for the "
         "third clock; Qwen4 then wrote every file.",
+    "claude-opus-5.5-qwen4-agree-2":
+        "A second agree run of Claude Opus 5.5 and Qwen4 35B-A3B, on 2026-12-19. Qwen4's proposal was the "
+        "base and Umbra was its idea; Opus fixed its minutes and shadow geometry, then wrote every file and "
+        "built well beyond the signed plan, listing each addition in it.",
 }
 
 
