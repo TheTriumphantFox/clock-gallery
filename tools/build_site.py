@@ -223,6 +223,12 @@ BLURB = {
         "No dial: twin mainspring barrels, a going train with pinions, a pallet fork and a gold balance with a breathing hairspring, under blued hands.",
     "claude-opus-5.5-qwen4-agree-2/unique":
         "No hands: two planets circle the sun and the shadows they cast outward tell the hour and minute. A comet keeps the seconds, the moon's phase sits at 6.",
+    "claude-opus-5.5-luna-agree/hamilton":
+        "A steel field watch on an olive strap: an ivory dial, big dark numerals with a 13 to 24 inner track, and lume pips and sword hands that glow green at night. No date.",
+    "claude-opus-5.5-luna-agree/skeleton":
+        "No dial: curved steel bridges with blued screws over a gold going train that turns at matching rates, a pallet fork and a balance beating 3 times a second.",
+    "claude-opus-5.5-luna-agree/orrery":
+        "No hands: a planet circling the sun gives the hour, a moon circling the planet the minute, and a mote circling the moon the seconds, trailing a fading lace.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -259,6 +265,10 @@ GROUP_NOTE = {
         "A second agree run of Claude Opus 5.5 and Qwen4 35B-A3B, on 2026-12-19. Qwen4's proposal was the "
         "base and Umbra was its idea; Opus fixed its minutes and shadow geometry, then wrote every file and "
         "built well beyond the signed plan, listing each addition in it.",
+    "claude-opus-5.5-luna-agree":
+        "Claude Opus 5.5 hosting GPT-6 Luna in agree mode, on 2026-12-19. Neither proposal was the base: "
+        "the signed plan took parts from both (Luna's ivory dial, Opus's gear train, Opus's nested orbits "
+        "with Luna's name, palette and tide), and Opus wrote every file.",
 }
 
 

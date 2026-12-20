@@ -134,5 +134,8 @@
 {"id":"qwen4-35b-a3b-nano/loom","name":"Chromatic Loom","blurb":"Chromatic Loom: woven radial clock, no…","file":"qwen4-35b-a3b-nano__loom.png"},
 {"id":"claude-opus-5.5-qwen4-agree-2/hamilton","name":"Hamilton","blurb":"Khaki field watch on a canvas strap.","file":"claude-opus-5.5-qwen4-agree-2__hamilton.png"},
 {"id":"claude-opus-5.5-qwen4-agree-2/skeleton","name":"Skeleton","blurb":"Twin barrels and a full going train.","file":"claude-opus-5.5-qwen4-agree-2__skeleton.png"},
-{"id":"claude-opus-5.5-qwen4-agree-2/unique","name":"Umbra","blurb":"A shadow orrery with no hands.","file":"claude-opus-5.5-qwen4-agree-2__unique.png"}
+{"id":"claude-opus-5.5-qwen4-agree-2/unique","name":"Umbra","blurb":"A shadow orrery with no hands.","file":"claude-opus-5.5-qwen4-agree-2__unique.png"},
+{"id":"claude-opus-5.5-luna-agree/hamilton","name":"Hamilton","blurb":"Ivory field dial, 24 h track, lume.","file":"claude-opus-5.5-luna-agree__hamilton.png"},
+{"id":"claude-opus-5.5-luna-agree/skeleton","name":"Skeleton","blurb":"A working gear train and a 3 Hz balance.","file":"claude-opus-5.5-luna-agree__skeleton.png"},
+{"id":"claude-opus-5.5-luna-agree/orrery","name":"Tidal Orrery","blurb":"Hour planet, minute moon, seconds mote.","file":"claude-opus-5.5-luna-agree__orrery.png"}
 ]
