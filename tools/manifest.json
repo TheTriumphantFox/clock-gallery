@@ -137,5 +137,11 @@
 {"id":"claude-opus-5.5-qwen4-agree-2/unique","name":"Umbra","blurb":"A shadow orrery with no hands.","file":"claude-opus-5.5-qwen4-agree-2__unique.png"},
 {"id":"claude-opus-5.5-luna-agree/hamilton","name":"Hamilton","blurb":"Ivory field dial, 24 h track, lume.","file":"claude-opus-5.5-luna-agree__hamilton.png"},
 {"id":"claude-opus-5.5-luna-agree/skeleton","name":"Skeleton","blurb":"A working gear train and a 3 Hz balance.","file":"claude-opus-5.5-luna-agree__skeleton.png"},
-{"id":"claude-opus-5.5-luna-agree/orrery","name":"Tidal Orrery","blurb":"Hour planet, minute moon, seconds mote.","file":"claude-opus-5.5-luna-agree__orrery.png"}
+{"id":"claude-opus-5.5-luna-agree/orrery","name":"Tidal Orrery","blurb":"Hour planet, minute moon, seconds mote.","file":"claude-opus-5.5-luna-agree__orrery.png"},
+{"id":"qwen4-35b-a3b-nano-m5n/hamilton","name":"Hamilton Study","blurb":"Ivory railroad pocket watch, Arabic numerals, small seconds stepping 8x a second","file":"qwen4-35b-a3b-nano-m5n__hamilton.png"},
+{"id":"qwen4-35b-a3b-nano-m5n/skeleton","name":"Skeleton","blurb":"Open movement over the desktop: five-wheel train, 4 Hz balance, Geneva-striped bridges","file":"qwen4-35b-a3b-nano-m5n__skeleton.png"},
+{"id":"qwen4-35b-a3b-nano-m5n/orrery","name":"Orrery","blurb":"Hour, minute and second bodies circling a pulsing sun, comet trail, rim warms at dawn and dusk","file":"qwen4-35b-a3b-nano-m5n__orrery.png"},
+{"id":"qwen4-35b-a3b-glimmer-mg/hamilton-khaki","name":"Hamilton Khaki","blurb":"Khaki field dial, sword hands with lume, red seconds, date window at 3","file":"qwen4-35b-a3b-glimmer-mg__hamilton-khaki.png"},
+{"id":"qwen4-35b-a3b-glimmer-mg/skeleton-openwork","name":"Skeleton Openwork","blurb":"Gilt and coloured wheels behind glass, sweeping balance, steel bridges","file":"qwen4-35b-a3b-glimmer-mg__skeleton-openwork.png"},
+{"id":"qwen4-35b-a3b-glimmer-mg/astrolabe-one-of-one","name":"Astrolabe","blurb":"Octagonal brass case, starry navy rete, Roman hours, sun and moon pointers","file":"qwen4-35b-a3b-glimmer-mg__astrolabe-one-of-one.png"}
 ]

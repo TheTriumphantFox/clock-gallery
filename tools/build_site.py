@@ -229,6 +229,18 @@ BLURB = {
         "No dial: curved steel bridges with blued screws over a gold going train that turns at matching rates, a pallet fork and a balance beating 3 times a second.",
     "claude-opus-5.5-luna-agree/orrery":
         "No hands: a planet circling the sun gives the hour, a moon circling the planet the minute, and a mote circling the moon the seconds, trailing a fading lace.",
+    "qwen4-35b-a3b-nano-m5n/hamilton":
+        "An ivory railroad pocket watch with a crown and bow, black Arabic numerals, long blued hands and small seconds at 6 that step eight times a second.",
+    "qwen4-35b-a3b-nano-m5n/skeleton":
+        "An open movement with no dial: a five-wheel train, a 4 Hz balance with a hairspring and a rocking pallet, under Geneva-striped bridges.",
+    "qwen4-35b-a3b-nano-m5n/orrery":
+        "No hands: hour, minute and second bodies circle a pulsing sun on their own rings, the seconds with a comet trail; the rim warms at dawn and dusk.",
+    "qwen4-35b-a3b-glimmer-mg/hamilton-khaki":
+        "A khaki field dial in a steel case: big cream numerals, lumed sword hands, a red seconds hand and a date window at 3.",
+    "qwen4-35b-a3b-glimmer-mg/skeleton-openwork":
+        "A glass dial over a gilt centre wheel, pink and blue jewelled wheels, a hairspring and a balance at 12, held by two steel bridges.",
+    "qwen4-35b-a3b-glimmer-mg/astrolabe-one-of-one":
+        "An octagonal brass case around a starry navy rete and a tilted ecliptic ring: a sun blade for the hour, a crescent moon for the minute. Its Roman hours sit one hour round, with XI at the top.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -269,6 +281,14 @@ GROUP_NOTE = {
         "Claude Opus 5.5 hosting GPT-6 Luna in agree mode, on 2026-12-19. Neither proposal was the base: "
         "the signed plan took parts from both (Luna's ivory dial, Opus's gear train, Opus's nested orbits "
         "with Luna's name, palette and tide), and Opus wrote every file.",
+    "qwen4-35b-a3b-nano-m5n":
+        "Qwen4 35B-A3B and Mistral 5 Nano again, on 2026-12-20, with Nano on a faster engine. All three "
+        "faces came from Nano's proposal, drawn together in one window, and Nano caught Qwen4's draft "
+        "reading the time in UTC. Qwen4 wrote every file and finished from step-by-step instructions.",
+    "qwen4-35b-a3b-glimmer-mg":
+        "Qwen4 35B-A3B hosting Muse Glimmer 1.5 in agree mode, on 2026-12-21. Glimmer's proposal was the "
+        "base for every face, and its arithmetic on the balance's swing changed the plan; Qwen4 added to "
+        "each face and wrote every file.",
 }
 
 
