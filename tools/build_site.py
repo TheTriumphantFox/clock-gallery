@@ -241,6 +241,18 @@ BLURB = {
         "A glass dial over a gilt centre wheel, pink and blue jewelled wheels, a hairspring and a balance at 12, held by two steel bridges.",
     "qwen4-35b-a3b-glimmer-mg/astrolabe-one-of-one":
         "An octagonal brass case around a starry navy rete and a tilted ecliptic ring: a sun blade for the hour, a crescent moon for the minute. Its Roman hours sit one hour round, with XI at the top.",
+    "qwen3.8-flash-next-iq3_s-nano/hamilton":
+        "Drawn in braille dots: a regulator dial with a 60-dot minute track, hour and minute hands, and a small seconds register at 6.",
+    "qwen3.8-flash-next-iq3_s-nano/skeleton":
+        "Drawn in braille dots: an open movement with bridges over three meshing gears and a swinging balance.",
+    "qwen3.8-flash-next-iq3_s-nano/armillace":
+        "Drawn in braille dots: an armillary sphere whose bands turn against each other, with gnomon hands. At this size the bands tangle into a knot.",
+    "qwen3.8-flash-next-iq3_s-glimmer/hamilton":
+        "A black field dial in a steel case: cream lumed Arabic numerals, a railroad track, and a red seconds hand with a dot near its tip.",
+    "qwen3.8-flash-next-iq3_s-glimmer/skeleton":
+        "Steel bridges over a gilt going train whose gear ratios are checked when it loads, a 4 Hz balance and sub-seconds, under Roman quarters.",
+    "qwen3.8-flash-next-iq3_s-glimmer/chart":
+        "A polar plot: the minute is the angle and the hour is the distance from the centre, one ring per hour, with the seconds ticking round the rim.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -289,6 +301,13 @@ GROUP_NOTE = {
         "Qwen4 35B-A3B hosting Muse Glimmer 1.5 in agree mode, on 2026-12-21. Glimmer's proposal was the "
         "base for every face, and its arithmetic on the balance's swing changed the plan; Qwen4 added to "
         "each face and wrote every file.",
+    "qwen3.8-flash-next-iq3_s-nano":
+        "Qwen3.8 Flash-Next IQ3_S hosting Mistral 5 Nano in agree mode, on 2026-12-21. Flash-Next's cairo windows came up "
+        "empty, it decided cairo did not work on this conky (it does), and it drew all three faces as braille dot text. "
+        "The pictures set the same characters in the same font. Finished from step-by-step instructions on placement.",
+    "qwen3.8-flash-next-iq3_s-glimmer":
+        "Qwen3.8 Flash-Next IQ3_S hosting Muse Glimmer 1.5 in agree mode, on 2026-12-21. The Polar Plot was Glimmer's "
+        "idea; Flash-Next wrote every file and finished from step-by-step instructions once the drawing surface was fixed.",
 }
 
 

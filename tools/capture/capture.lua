@@ -22,6 +22,10 @@
        CAP_ONLY   substring filter on the id
 ]]
 
+-- The cairo binding is not global until something requires it; dials loaded
+-- through a dial.lua adapter never pass through lib/standalone.lua, which does.
+require 'cairo'
+
 local DIR  = os.getenv('CLOCK_DIR') or (os.getenv('HOME') .. '/.config/conky/clocks')
 local OUT  = os.getenv('CAP_OUT') or 'assets/img'
 local META = os.getenv('CAP_META') or 'tools/manifest.json'

@@ -143,5 +143,11 @@
 {"id":"qwen4-35b-a3b-nano-m5n/orrery","name":"Orrery","blurb":"Hour, minute and second bodies circling a pulsing sun, comet trail, rim warms at dawn and dusk","file":"qwen4-35b-a3b-nano-m5n__orrery.png"},
 {"id":"qwen4-35b-a3b-glimmer-mg/hamilton-khaki","name":"Hamilton Khaki","blurb":"Khaki field dial, sword hands with lume, red seconds, date window at 3","file":"qwen4-35b-a3b-glimmer-mg__hamilton-khaki.png"},
 {"id":"qwen4-35b-a3b-glimmer-mg/skeleton-openwork","name":"Skeleton Openwork","blurb":"Gilt and coloured wheels behind glass, sweeping balance, steel bridges","file":"qwen4-35b-a3b-glimmer-mg__skeleton-openwork.png"},
-{"id":"qwen4-35b-a3b-glimmer-mg/astrolabe-one-of-one","name":"Astrolabe","blurb":"Octagonal brass case, starry navy rete, Roman hours, sun and moon pointers","file":"qwen4-35b-a3b-glimmer-mg__astrolabe-one-of-one.png"}
+{"id":"qwen4-35b-a3b-glimmer-mg/astrolabe-one-of-one","name":"Astrolabe","blurb":"Octagonal brass case, starry navy rete, Roman hours, sun and moon pointers","file":"qwen4-35b-a3b-glimmer-mg__astrolabe-one-of-one.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano/hamilton","name":"Hamilton","blurb":"Braille dot regulator dial, 60-dot track, small seconds register","file":"qwen3.8-flash-next-iq3_s-nano__hamilton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano/skeleton","name":"Skeleton","blurb":"Braille dot open movement: bridges, three meshing gears, swinging balance","file":"qwen3.8-flash-next-iq3_s-nano__skeleton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano/armillace","name":"Armillace","blurb":"Braille dot armillary sphere, counter-rotating bands, gnomon hands","file":"qwen3.8-flash-next-iq3_s-nano__armillace.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer/hamilton","name":"Hamilton Field","blurb":"Black field dial, lumed Arabic numerals, railroad track","file":"qwen3.8-flash-next-iq3_s-glimmer__hamilton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer/skeleton","name":"Skeleton","blurb":"Bridged gear train with exact ratios, 4 Hz balance, sub-seconds","file":"qwen3.8-flash-next-iq3_s-glimmer__skeleton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer/chart","name":"Polar Plot","blurb":"Minutes go round, hours go out: a 12-turn spiral of hours","file":"qwen3.8-flash-next-iq3_s-glimmer__chart.png"}
 ]
