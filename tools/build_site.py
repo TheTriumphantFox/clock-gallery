@@ -253,6 +253,12 @@ BLURB = {
         "Steel bridges over a gilt going train whose gear ratios are checked when it loads, a 4 Hz balance and sub-seconds, under Roman quarters.",
     "qwen3.8-flash-next-iq3_s-glimmer/chart":
         "A polar plot: the minute is the angle and the hour is the distance from the centre, one ring per hour, with the seconds ticking round the rim.",
+    "qwen4-35b-a3b-q4e/hamilton":
+        "A Hamilton Khaki Field: matte black dial, bold white Arabic numerals, a railroad track, a date window at 3 and cream sword hands with radium lume.",
+    "qwen4-35b-a3b-q4e/skeleton":
+        "An open movement under smoked glass: a brass going train whose escape wheel steps once a second, a balance with hairspring and pallet fork, and translucent bridges.",
+    "qwen4-35b-a3b-q4e/orrery":
+        "Orrery No. 7: a gold planet for the hour and an ice-blue one for the minute circle a breathing sun, a comet sweeps the seconds, and a moon at six shows the real phase.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -308,6 +314,9 @@ GROUP_NOTE = {
     "qwen3.8-flash-next-iq3_s-glimmer":
         "Qwen3.8 Flash-Next IQ3_S hosting Muse Glimmer 1.5 in agree mode, on 2026-12-21. The Polar Plot was Glimmer's "
         "idea; Flash-Next wrote every file and finished from step-by-step instructions once the drawing surface was fixed.",
+    "qwen4-35b-a3b-q4e":
+        "Qwen4 35B-A3B on its own again, on 2026-12-21, after its agree runs with Nano and Glimmer: the same model as the "
+        "Dec 08 set, now on the q4e engine. Passed in 47 minutes with one nudge, which only moved the row off the desktop's bar.",
 }
 
 
