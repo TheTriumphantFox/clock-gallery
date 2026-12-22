@@ -229,6 +229,18 @@ BLURB = {
         "No dial: curved steel bridges with blued screws over a gold going train that turns at matching rates, a pallet fork and a balance beating 3 times a second.",
     "claude-opus-5.5-luna-agree/orrery":
         "No hands: a planet circling the sun gives the hour, a moon circling the planet the minute, and a mote circling the moon the seconds, trailing a fading lace.",
+    "claude-opus-5.6/hamilton":
+        "A Hamilton Khaki Field on an olive canvas strap: matte black dial, cream numerals with a 13 to 24 inner track, lume triangles and syringe hands, seconds stepping five times a second.",
+    "claude-opus-5.6/skeleton":
+        "An openworked watch under a white Roman chapter ring: curved steel bridges with blued screws over a gold train whose tooth counts give one turn an hour and one a minute, with a moving escapement and balance.",
+    "claude-opus-5.6/lodestone":
+        "The hands are magnets hidden under paper: rust-red iron filings show the hour and blue-black ones the minute, and a steel ball rolling round the rim counts the seconds and stirs the filings as it passes.",
+    "claude-sonnet-5.6/hamilton":
+        "A Khaki Field Mechanical: brushed steel case, olive strap, black dial with cream numerals and a 13 to 24 track, lumed syringe hands, seconds stepping five times a second.",
+    "claude-sonnet-5.6/skeleton":
+        "A rose-gold case over a black Roman ring: steel bridges and blued screws above a gold train that meshes at true ratios, a swinging balance, a rocking pallet fork and small seconds at 6.",
+    "claude-sonnet-5.6/koi":
+        "A pond with stepping stones for the hours: a broad red koi is the hour hand and a long gold one the minute, a water strider hops round once a minute leaving ripples, and the water follows the time of day.",
     "qwen4-35b-a3b-nano-m5n/hamilton":
         "An ivory railroad pocket watch with a crown and bow, black Arabic numerals, long blued hands and small seconds at 6 that step eight times a second.",
     "qwen4-35b-a3b-nano-m5n/skeleton":
@@ -305,6 +317,12 @@ GROUP_NOTE = {
         "Claude Opus 5.5 hosting GPT-6 Luna in agree mode, on 2026-12-19. Neither proposal was the base: "
         "the signed plan took parts from both (Luna's ivory dial, Opus's gear train, Opus's nested orbits "
         "with Luna's name, palette and tide), and Opus wrote every file.",
+    "claude-opus-5.6":
+        "Claude Opus 5.6 on its own, on 2026-12-21, headless and blind. It placed all three right first time and passed in 8 minutes "
+        "with no nudge. Lodestone is an idea two earlier Opus models also reached, with no sight of theirs.",
+    "claude-sonnet-5.6":
+        "Claude Sonnet 5.6 on its own, on 2026-12-21, headless and blind, minutes after Opus 5.6. It passed in about 5 minutes "
+        "with one nudge, which moved the row off the desktop's bar and panels. Koi Pond echoes an earlier koi clock it never saw.",
     "qwen4-35b-a3b-nano-m5n":
         "Qwen4 35B-A3B and Mistral 5 Nano again, on 2026-12-20, with Nano on a faster engine. All three "
         "faces came from Nano's proposal, drawn together in one window, and Nano caught Qwen4's draft "

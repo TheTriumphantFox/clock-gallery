@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Clock Gallery — 157 analogue dials drawn in Lua/Cairo</title>
-<meta name="description" content="157 analogue clock faces, each one a Lua/Cairo program
+<title>Clock Gallery — 163 analogue dials drawn in Lua/Cairo</title>
+<meta name="description" content="163 analogue clock faces, each one a Lua/Cairo program
   that Conky runs on a Linux desktop. Rendered offscreen at their desktop size — screenshots, not source.">
 <meta property="og:title" content="Clock Gallery">
-<meta property="og:description" content="157 analogue dials drawn in Lua/Cairo, rendered from the code that runs them.">
+<meta property="og:description" content="163 analogue dials drawn in Lua/Cairo, rendered from the code that runs them.">
 <meta property="og:type" content="website">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='13' fill='none' stroke='%23c8a24a' stroke-width='2'/%3E%3Cpath d='M16 8v8l6 3' fill='none' stroke='%23e8e4dc' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
 <style>
@@ -108,14 +108,14 @@
 <body>
 <header>
   <h1>Clock Gallery</h1>
-  <p class="lede"><b>157 analogue dials</b>, every one of them a Lua/Cairo program that Conky
+  <p class="lede"><b>163 analogue dials</b>, every one of them a Lua/Cairo program that Conky
   draws on a Linux desktop — hands, gear trains, moon phases, orbits and interference fringes, all
   painted a frame at a time. What is here are the <b>screenshots</b>, not the source: each image is
   that clock's own drawing code run once into an offscreen surface, at the size it is drawn on screen.</p>
 </header>
 
 <div class="bar"><div class="bar-in">
-  <span class="stats"><b>157</b> dials · <b>47</b> makers · <b>9</b> co-authored</span>
+  <span class="stats"><b>163</b> dials · <b>49</b> makers · <b>9</b> co-authored</span>
   <input id="q" type="search" placeholder="Filter by name, maker, or what it does…" aria-label="Filter dials">
   <button id="matte" title="Switch the tile behind each dial">Light matte</button>
   <span class="stats" id="shown"></span>
@@ -730,6 +730,51 @@
       </figure>
     </div>
   </section>
+  <section class="group" data-model="claude-opus-5.6">
+    <h2 class="model" id="m-claude-opus-5.6"><span class="model-name">claude-opus-5.6</span><span class="model-n">3</span></h2>
+    <p class="setnote">Claude Opus 5.6 on its own, on 2026-12-21, headless and blind. It placed all three right first time and passed in 8 minutes with no nudge. Lodestone is an idea two earlier Opus models also reached, with no sight of theirs.</p>
+    <div class="grid">
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-opus-5.6__hamilton.png"
+          data-name="Hamilton Khaki" data-model="claude-opus-5.6"
+          data-credit="" data-text="hamilton khaki claude-opus-5.6 hamilton a hamilton khaki field on an olive canvas strap: matte black dial, cream numerals with a 13 to 24 inner track, lume triangles and syringe hands, seconds stepping five times a second. ">
+        <div class="matte"><img src="assets/img/claude-opus-5.6__hamilton.png"
+             alt="Hamilton Khaki, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Hamilton Khaki</span>
+          <p class="blurb">A Hamilton Khaki Field on an olive canvas strap: matte black dial, cream numerals with a 13 to 24 inner track, lume triangles and syringe hands, seconds stepping five times a second.</p>
+          
+          <span class="slug">hamilton</span>
+        </figcaption>
+      </figure>
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-opus-5.6__lodestone.png"
+          data-name="Lodestone" data-model="claude-opus-5.6"
+          data-credit="" data-text="lodestone claude-opus-5.6 lodestone the hands are magnets hidden under paper: rust-red iron filings show the hour and blue-black ones the minute, and a steel ball rolling round the rim counts the seconds and stirs the filings as it passes. ">
+        <div class="matte"><img src="assets/img/claude-opus-5.6__lodestone.png"
+             alt="Lodestone, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Lodestone</span>
+          <p class="blurb">The hands are magnets hidden under paper: rust-red iron filings show the hour and blue-black ones the minute, and a steel ball rolling round the rim counts the seconds and stirs the filings as it passes.</p>
+          
+          <span class="slug">lodestone</span>
+        </figcaption>
+      </figure>
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-opus-5.6__skeleton.png"
+          data-name="Skeleton" data-model="claude-opus-5.6"
+          data-credit="" data-text="skeleton claude-opus-5.6 skeleton an openworked watch under a white roman chapter ring: curved steel bridges with blued screws over a gold train whose tooth counts give one turn an hour and one a minute, with a moving escapement and balance. ">
+        <div class="matte"><img src="assets/img/claude-opus-5.6__skeleton.png"
+             alt="Skeleton, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Skeleton</span>
+          <p class="blurb">An openworked watch under a white Roman chapter ring: curved steel bridges with blued screws over a gold train whose tooth counts give one turn an hour and one a minute, with a moving escapement and balance.</p>
+          
+          <span class="slug">skeleton</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
   <section class="group" data-model="claude-sonnet-5">
     <h2 class="model" id="m-claude-sonnet-5"><span class="model-name">claude-sonnet-5</span><span class="model-n">3</span></h2>
     <div class="grid">
@@ -812,6 +857,51 @@
         <figcaption>
           <span class="name">Skeleton</span>
           <p class="blurb">Skeleton watch. The movement is…</p>
+          
+          <span class="slug">skeleton</span>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+  <section class="group" data-model="claude-sonnet-5.6">
+    <h2 class="model" id="m-claude-sonnet-5.6"><span class="model-name">claude-sonnet-5.6</span><span class="model-n">3</span></h2>
+    <p class="setnote">Claude Sonnet 5.6 on its own, on 2026-12-21, headless and blind, minutes after Opus 5.6. It passed in about 5 minutes with one nudge, which moved the row off the desktop&#x27;s bar and panels. Koi Pond echoes an earlier koi clock it never saw.</p>
+    <div class="grid">
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-sonnet-5.6__hamilton.png"
+          data-name="Field Watch" data-model="claude-sonnet-5.6"
+          data-credit="" data-text="field watch claude-sonnet-5.6 hamilton a khaki field mechanical: brushed steel case, olive strap, black dial with cream numerals and a 13 to 24 track, lumed syringe hands, seconds stepping five times a second. ">
+        <div class="matte"><img src="assets/img/claude-sonnet-5.6__hamilton.png"
+             alt="Field Watch, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Field Watch</span>
+          <p class="blurb">A Khaki Field Mechanical: brushed steel case, olive strap, black dial with cream numerals and a 13 to 24 track, lumed syringe hands, seconds stepping five times a second.</p>
+          
+          <span class="slug">hamilton</span>
+        </figcaption>
+      </figure>
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-sonnet-5.6__koi.png"
+          data-name="Koi Pond" data-model="claude-sonnet-5.6"
+          data-credit="" data-text="koi pond claude-sonnet-5.6 koi a pond with stepping stones for the hours: a broad red koi is the hour hand and a long gold one the minute, a water strider hops round once a minute leaving ripples, and the water follows the time of day. ">
+        <div class="matte"><img src="assets/img/claude-sonnet-5.6__koi.png"
+             alt="Koi Pond, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Koi Pond</span>
+          <p class="blurb">A pond with stepping stones for the hours: a broad red koi is the hour hand and a long gold one the minute, a water strider hops round once a minute leaving ripples, and the water follows the time of day.</p>
+          
+          <span class="slug">koi</span>
+        </figcaption>
+      </figure>
+      <figure class="card" tabindex="0"
+          data-img="assets/img/claude-sonnet-5.6__skeleton.png"
+          data-name="Skeleton" data-model="claude-sonnet-5.6"
+          data-credit="" data-text="skeleton claude-sonnet-5.6 skeleton a rose-gold case over a black roman ring: steel bridges and blued screws above a gold train that meshes at true ratios, a swinging balance, a rocking pallet fork and small seconds at 6. ">
+        <div class="matte"><img src="assets/img/claude-sonnet-5.6__skeleton.png"
+             alt="Skeleton, an analogue clock face" loading="lazy" width="640" height="640"></div>
+        <figcaption>
+          <span class="name">Skeleton</span>
+          <p class="blurb">A rose-gold case over a black Roman ring: steel bridges and blued screws above a gold train that meshes at true ratios, a swinging balance, a rocking pallet fork and small seconds at 6.</p>
           
           <span class="slug">skeleton</span>
         </figcaption>
