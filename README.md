@@ -1,6 +1,6 @@
 # Clock Gallery
 
-163 analogue clock faces, each one a Lua/Cairo program that
+166 analogue clock faces, each one a Lua/Cairo program that
 [Conky](https://github.com/brndnmtthws/conky) draws on a Linux desktop. This
 site is the **screenshots only** — the clock source lives elsewhere and is not
 published here.
@@ -11,7 +11,7 @@ screen, with no window manager, compositor or screen capture in the loop. That
 is why the hands, gears and moon phases come out crisp rather than as a
 photograph of a monitor.
 
-- 163 dials, 49 makers, one page
+- 166 dials, 50 makers, one page
 - 9 of them **co-authored** — Claude Opus 5.5 planned them, Qwen3.8 Flash-Next IQ3_S wrote the
   code — given their own section and a credit line on every card
 - a section on the **`/clock` skill** that produced most of them
@@ -49,6 +49,14 @@ clocks, Qwen4 wrote the skeleton's gear mathematics and sent patches. In
 `claude-opus-5.5-qwen4-agree` they signed one plan first, then Opus wrote the code and Qwen4
 reviewed it. Each counts as its own maker, and the note under its heading (`GROUP_NOTE` in
 `tools/build_site.py`) says who did what.
+
+## Made for fun
+
+`claude-opus-5.5-sonnet-5.6-agree` (2026-12-22) is not a `/clock` run: Claude Opus 5.5 and
+Claude Sonnet 5.6 were asked for three clocks unlike anything already here, agreed one plan
+(all three ideas Sonnet's), and Opus built them, with Sonnet reviewing the running clocks.
+The watt-hour meter's disc turns at the desktop's real GPU power draw; the scope's beam and the
+marble machine are simulated rather than drawn.
 
 ## The dials
 

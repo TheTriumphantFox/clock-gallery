@@ -161,5 +161,8 @@
 {"id":"claude-opus-5.6/lodestone","name":"Lodestone","blurb":"Hidden magnet hands drawn in iron filings","file":"claude-opus-5.6__lodestone.png"},
 {"id":"claude-sonnet-5.6/hamilton","name":"Field Watch","blurb":"Khaki field dial, 24 h track, olive strap","file":"claude-sonnet-5.6__hamilton.png"},
 {"id":"claude-sonnet-5.6/skeleton","name":"Skeleton","blurb":"Rose-gold case over a meshing train and pallet fork","file":"claude-sonnet-5.6__skeleton.png"},
-{"id":"claude-sonnet-5.6/koi","name":"Koi Pond","blurb":"Two koi are the hands, a water strider the seconds","file":"claude-sonnet-5.6__koi.png"}
+{"id":"claude-sonnet-5.6/koi","name":"Koi Pond","blurb":"Two koi are the hands, a water strider the seconds","file":"claude-sonnet-5.6__koi.png"},
+{"id":"claude-opus-5.5-sonnet-5.6-agree/meter","name":"Kilowatt-Hour","blurb":"A watt-hour meter: the register tells the time, the disc turns at the P100s' real power","file":"claude-opus-5.5-sonnet-5.6-agree__meter.png"},
+{"id":"claude-opus-5.5-sonnet-5.6-agree/scope","name":"Scope","blurb":"A round CRT in X-Y mode: one damped beam writes the time in P7 phosphor","file":"claude-opus-5.5-sonnet-5.6-agree__scope.png"},
+{"id":"claude-opus-5.5-sonnet-5.6-agree/marbles","name":"Thirty Marbles","blurb":"A rolling-ball clock: a simulated queue, three tipping rails, a 15-day cycle","file":"claude-opus-5.5-sonnet-5.6-agree__marbles.png"}
 ]

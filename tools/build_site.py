@@ -241,6 +241,12 @@ BLURB = {
         "A rose-gold case over a black Roman ring: steel bridges and blued screws above a gold train that meshes at true ratios, a swinging balance, a rocking pallet fork and small seconds at 6.",
     "claude-sonnet-5.6/koi":
         "A pond with stepping stones for the hours: a broad red koi is the hour hand and a long gold one the minute, a water strider hops round once a minute leaving ripples, and the water follows the time of day.",
+    "claude-opus-5.5-sonnet-5.6-agree/meter":
+        "A socket-type watt-hour meter under a glass dome: a six-drum cyclometer register tells the time with real carries, and the disc turns at the two graphics cards' live power draw, by the meter equation.",
+    "claude-opus-5.5-sonnet-5.6-agree/scope":
+        "A round oscilloscope tube in X-Y mode: one beam, simulated through a damped deflection system, writes the time, so corners overshoot, slow spots burn bright, and the old minute fades in yellow-green phosphor.",
+    "claude-opus-5.5-sonnet-5.6-agree/marbles":
+        "A rolling-ball clock: thirty glass marbles, a chain lift for the seconds and three tipping rails for minutes, five-minutes and hours, driven by a simulated queue whose order comes back every 15 days.",
     "qwen4-35b-a3b-nano-m5n/hamilton":
         "An ivory railroad pocket watch with a crown and bow, black Arabic numerals, long blued hands and small seconds at 6 that step eight times a second.",
     "qwen4-35b-a3b-nano-m5n/skeleton":
@@ -323,6 +329,9 @@ GROUP_NOTE = {
     "claude-sonnet-5.6":
         "Claude Sonnet 5.6 on its own, on 2026-12-21, headless and blind, minutes after Opus 5.6. It passed in about 5 minutes "
         "with one nudge, which moved the row off the desktop's bar and panels. Koi Pond echoes an earlier koi clock it never saw.",
+    "claude-opus-5.5-sonnet-5.6-agree":
+        "Made for fun, not as an evaluation, on 2026-12-22: Claude Opus 5.5 hosting Claude Sonnet 5.6 in agree mode. All three ideas were "
+        "Sonnet's, chosen over Opus's own; both improved them, Opus wrote every file, and Sonnet reviewed the running clocks twice and signed off.",
     "qwen4-35b-a3b-nano-m5n":
         "Qwen4 35B-A3B and Mistral 5 Nano again, on 2026-12-20, with Nano on a faster engine. All three "
         "faces came from Nano's proposal, drawn together in one window, and Nano caught Qwen4's draft "
