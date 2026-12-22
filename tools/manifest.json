@@ -152,5 +152,8 @@
 {"id":"qwen3.8-flash-next-iq3_s-glimmer/chart","name":"Polar Plot","blurb":"Minutes go round, hours go out: a 12-turn spiral of hours","file":"qwen3.8-flash-next-iq3_s-glimmer__chart.png"},
 {"id":"qwen4-35b-a3b-q4e/hamilton","name":"Hamilton Khaki Field","blurb":"Black field dial, railroad track, radium lume, date at 3","file":"qwen4-35b-a3b-q4e__hamilton.png"},
 {"id":"qwen4-35b-a3b-q4e/skeleton","name":"Skeleton","blurb":"Brass going train, balance and pallet fork, smoked glass","file":"qwen4-35b-a3b-q4e__skeleton.png"},
-{"id":"qwen4-35b-a3b-q4e/orrery","name":"Orrery No. 7","blurb":"Planets for hands, comet seconds, real moon phase","file":"qwen4-35b-a3b-q4e__orrery.png"}
+{"id":"qwen4-35b-a3b-q4e/orrery","name":"Orrery No. 7","blurb":"Planets for hands, comet seconds, real moon phase","file":"qwen4-35b-a3b-q4e__orrery.png"},
+{"id":"qwen4-35b-a3b-glimmer/hamilton","name":"Field and Rail","blurb":"Khaki Field dial, date at 3, crown, day/night lume","file":"qwen4-35b-a3b-glimmer__hamilton.png"},
+{"id":"qwen4-35b-a3b-glimmer/skeleton","name":"Openwork Calibre","blurb":"Meshed train, 2 Hz balance, cotes de Geneve bridges","file":"qwen4-35b-a3b-glimmer__skeleton.png"},
+{"id":"qwen4-35b-a3b-glimmer/orbital","name":"Orbital, One of One","blurb":"Hour body on a tilted ellipse, comet seconds","file":"qwen4-35b-a3b-glimmer__orbital.png"}
 ]

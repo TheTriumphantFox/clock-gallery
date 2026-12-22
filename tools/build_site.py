@@ -259,6 +259,12 @@ BLURB = {
         "An open movement under smoked glass: a brass going train whose escape wheel steps once a second, a balance with hairspring and pallet fork, and translucent bridges.",
     "qwen4-35b-a3b-q4e/orrery":
         "Orrery No. 7: a gold planet for the hour and an ice-blue one for the minute circle a breathing sun, a comet sweeps the seconds, and a moon at six shows the real phase.",
+    "qwen4-35b-a3b-glimmer/hamilton":
+        "Field and Rail: a black Khaki Field dial with upright cream numerals, lume plots, sword hands, a red seconds needle, a date window at 3 and a crown at the edge; the hand glow brightens at night.",
+    "qwen4-35b-a3b-glimmer/skeleton":
+        "Openwork Calibre: no dial, steel finger bridges striped with cotes de Geneve over a gilt barrel and a meshed going train, ruby jewels, blued screws and a wide-swinging 2 Hz balance.",
+    "qwen4-35b-a3b-glimmer/orbital":
+        "Orbital: in an octagonal brass case, a copper planet rides a tilted ellipse to give the hour, a silver moon circles for the minute, and a comet sweeps the seconds over a fixed starfield.",
     "mistral-5-nano/hamilton-original":
         "A cream railroad pocket watch with a bow at 12, black Arabic numerals and a date window.",
     "mistral-5-nano/skeleton-original":
@@ -317,6 +323,11 @@ GROUP_NOTE = {
     "qwen4-35b-a3b-q4e":
         "Qwen4 35B-A3B on its own again, on 2026-12-21, after its agree runs with Nano and Glimmer: the same model as the "
         "Dec 08 set, now on the q4e engine. Passed in 47 minutes with one nudge, which only moved the row off the desktop's bar.",
+    "qwen4-35b-a3b-glimmer":
+        "Qwen4 35B-A3B hosting Muse Glimmer 1.5 in agree mode again, on 2026-12-21 night, after the collaboration tool began sending "
+        "the host's whole proposal and asking what its own version did better in every part it gave up. Glimmer's ideas still set most "
+        "bases (the Orbital is Glimmer's); Qwen4 carried one of its own strengths into each, settled the sizes, the wordmark and the "
+        "balance's motion, and wrote every file. Passed in 48 minutes with one nudge.",
 }
 
 
