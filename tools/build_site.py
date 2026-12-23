@@ -247,6 +247,12 @@ BLURB = {
         "A round oscilloscope tube in X-Y mode: one beam, simulated through a damped deflection system, writes the time, so corners overshoot, slow spots burn bright, and the old minute fades in yellow-green phosphor.",
     "claude-opus-5.5-sonnet-5.6-agree/marbles":
         "A rolling-ball clock: thirty glass marbles, a chain lift for the seconds and three tipping rails for minutes, five-minutes and hours, driven by a simulated queue whose order comes back every 15 days.",
+    "claude-opus-5.5-sonnet-5.6-agree-2/kh72":
+        "A glass-domed watt-hour meter whose register counts time: three pointer dials for hours, ten-minutes and minutes, and a disk that turns once a minute, as a Kh 7.2 meter does on a steady 432 W load.",
+    "claude-opus-5.5-sonnet-5.6-agree-2/polariscope":
+        "Hands of clear film between crossed polarisers: every hand and hour-mark colour is computed from the film's thickness, crossings make new colours, and the seconds ride a squeezed ring that blooms stress fringes.",
+    "claude-opus-5.5-sonnet-5.6-agree-2/ballrun":
+        "A rolling-ball clock read by counting: a lift raises one steel ball a minute, and three rails for minutes, five-minutes and hours tip as they fill, all three in a chain on the hour.",
     "qwen4-35b-a3b-nano-m5n/hamilton":
         "An ivory railroad pocket watch with a crown and bow, black Arabic numerals, long blued hands and small seconds at 6 that step eight times a second.",
     "qwen4-35b-a3b-nano-m5n/skeleton":
@@ -332,6 +338,10 @@ GROUP_NOTE = {
     "claude-opus-5.5-sonnet-5.6-agree":
         "Made for fun, not as an evaluation, on 2026-12-22: Claude Opus 5.5 hosting Claude Sonnet 5.6 in agree mode. All three ideas were "
         "Sonnet's, chosen over Opus's own; both improved them, Opus wrote every file, and Sonnet reviewed the running clocks twice and signed off.",
+    "claude-opus-5.5-sonnet-5.6-agree-2":
+        "The same for-fun task rerun that night with the first set hidden from both models, so the second meter and ball clock are "
+        "coincidence, not copies. This time each picked blind before seeing the other's choice: Polariscope was Sonnet's idea, "
+        "Ball Run Opus's, and both proposed the meter. Opus wrote every file; Sonnet's review found three real faults, all fixed.",
     "qwen4-35b-a3b-nano-m5n":
         "Qwen4 35B-A3B and Mistral 5 Nano again, on 2026-12-20, with Nano on a faster engine. All three "
         "faces came from Nano's proposal, drawn together in one window, and Nano caught Qwen4's draft "

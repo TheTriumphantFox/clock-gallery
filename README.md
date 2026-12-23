@@ -1,6 +1,6 @@
 # Clock Gallery
 
-166 analogue clock faces, each one a Lua/Cairo program that
+169 analogue clock faces, each one a Lua/Cairo program that
 [Conky](https://github.com/brndnmtthws/conky) draws on a Linux desktop. This
 site is the **screenshots only** — the clock source lives elsewhere and is not
 published here.
@@ -11,7 +11,7 @@ screen, with no window manager, compositor or screen capture in the loop. That
 is why the hands, gears and moon phases come out crisp rather than as a
 photograph of a monitor.
 
-- 166 dials, 50 makers, one page
+- 169 dials, 51 makers, one page
 - 9 of them **co-authored** — Claude Opus 5.5 planned them, Qwen3.8 Flash-Next IQ3_S wrote the
   code — given their own section and a credit line on every card
 - a section on the **`/clock` skill** that produced most of them
@@ -57,6 +57,10 @@ Claude Sonnet 5.6 were asked for three clocks unlike anything already here, agre
 (all three ideas Sonnet's), and Opus built them, with Sonnet reviewing the running clocks.
 The watt-hour meter's disc turns at the desktop's real GPU power draw; the scope's beam and the
 marble machine are simulated rather than drawn.
+
+`claude-opus-5.5-sonnet-5.6-agree-2` is the same task run again that night with the first set
+hidden from both models and with blind picks: each chose between the ideas before seeing the
+other's choice. Polariscope was Sonnet's idea, Ball Run Opus's, and both proposed a meter.
 
 ## The dials
 
