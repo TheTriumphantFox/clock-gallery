@@ -223,6 +223,12 @@ BLURB = {
         "No dial: twin mainspring barrels, a going train with pinions, a pallet fork and a gold balance with a breathing hairspring, under blued hands.",
     "claude-opus-5.5-qwen4-agree-2/unique":
         "No hands: two planets circle the sun and the shadows they cast outward tell the hour and minute. A comet keeps the seconds, the moon's phase sits at 6.",
+    "claude-opus-5.5-qwen4-agree-3/hamilton":
+        "A steel field watch on an olive strap: cream numerals with a 13 to 24 inner track, sword hands, a seconds hand that steps six times a second, and a faint green glow at night.",
+    "claude-opus-5.5-qwen4-agree-3/skeleton":
+        "An openworked watch whose wheels mesh at true ratios, so the small seconds at 6 rides the fourth wheel. Blued Breguet hands under a silver ring of Roman numerals.",
+    "claude-opus-5.5-qwen4-agree-3/loom":
+        "No hands: string art on brass pins. A crimson bead marks the hour and a gold one the minute; each minute adds a thread, and the weave falls away on the hour.",
     "claude-opus-5.5-luna-agree/hamilton":
         "A steel field watch on an olive strap: an ivory dial, big dark numerals with a 13 to 24 inner track, and lume pips and sword hands that glow green at night. No date.",
     "claude-opus-5.5-luna-agree/skeleton":
@@ -325,6 +331,10 @@ GROUP_NOTE = {
         "A second agree run of Claude Opus 5.5 and Qwen4 35B-A3B, on 2026-12-19. Qwen4's proposal was the "
         "base and Umbra was its idea; Opus fixed its minutes and shadow geometry, then wrote every file and "
         "built well beyond the signed plan, listing each addition in it.",
+    "claude-opus-5.5-qwen4-agree-3":
+        "The Dec 19 pairing run again on 2026-12-22, now with blind picks: each side chose between the two proposals before seeing the other's "
+        "choice. They agreed on 11 of 15 parts, and argument settled the rest. The Loom and most of the design are Opus's; Qwen4 proposed "
+        "refinements and caught a gap in the plan. Opus wrote every file, and it passed with no nudge.",
     "claude-opus-5.5-luna-agree":
         "Claude Opus 5.5 hosting GPT-6 Luna in agree mode, on 2026-12-19. Neither proposal was the base: "
         "the signed plan took parts from both (Luna's ivory dial, Opus's gear train, Opus's nested orbits "

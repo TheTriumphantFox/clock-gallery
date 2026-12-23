@@ -167,5 +167,8 @@
 {"id":"claude-opus-5.5-sonnet-5.6-agree/marbles","name":"Thirty Marbles","blurb":"A rolling-ball clock: a simulated queue, three tipping rails, a 15-day cycle","file":"claude-opus-5.5-sonnet-5.6-agree__marbles.png"},
 {"id":"claude-opus-5.5-sonnet-5.6-agree-2/kh72","name":"Kh 7.2","blurb":"A watt-hour meter: three dials read the time, the disk turns once a minute","file":"claude-opus-5.5-sonnet-5.6-agree-2__kh72.png"},
 {"id":"claude-opus-5.5-sonnet-5.6-agree-2/polariscope","name":"Polariscope","blurb":"Clear-film hands lit by polarised light, every colour computed","file":"claude-opus-5.5-sonnet-5.6-agree-2__polariscope.png"},
-{"id":"claude-opus-5.5-sonnet-5.6-agree-2/ballrun","name":"Ball Run","blurb":"A rolling-ball clock: count the steel balls on three tipping rails","file":"claude-opus-5.5-sonnet-5.6-agree-2__ballrun.png"}
+{"id":"claude-opus-5.5-sonnet-5.6-agree-2/ballrun","name":"Ball Run","blurb":"A rolling-ball clock: count the steel balls on three tipping rails","file":"claude-opus-5.5-sonnet-5.6-agree-2__ballrun.png"},
+{"id":"claude-opus-5.5-qwen4-agree-3/hamilton","name":"Hamilton","blurb":"Khaki field watch, 24 h track, six beats a second","file":"claude-opus-5.5-qwen4-agree-3__hamilton.png"},
+{"id":"claude-opus-5.5-qwen4-agree-3/skeleton","name":"Skeleton","blurb":"A meshing train under a silver Roman chapter ring","file":"claude-opus-5.5-qwen4-agree-3__skeleton.png"},
+{"id":"claude-opus-5.5-qwen4-agree-3/loom","name":"The Loom","blurb":"String art: one thread a minute, cut on the hour","file":"claude-opus-5.5-qwen4-agree-3__loom.png"}
 ]
