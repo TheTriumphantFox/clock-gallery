@@ -170,5 +170,17 @@
 {"id":"claude-opus-5.5-sonnet-5.6-agree-2/ballrun","name":"Ball Run","blurb":"A rolling-ball clock: count the steel balls on three tipping rails","file":"claude-opus-5.5-sonnet-5.6-agree-2__ballrun.png"},
 {"id":"claude-opus-5.5-qwen4-agree-3/hamilton","name":"Hamilton","blurb":"Khaki field watch, 24 h track, six beats a second","file":"claude-opus-5.5-qwen4-agree-3__hamilton.png"},
 {"id":"claude-opus-5.5-qwen4-agree-3/skeleton","name":"Skeleton","blurb":"A meshing train under a silver Roman chapter ring","file":"claude-opus-5.5-qwen4-agree-3__skeleton.png"},
-{"id":"claude-opus-5.5-qwen4-agree-3/loom","name":"The Loom","blurb":"String art: one thread a minute, cut on the hour","file":"claude-opus-5.5-qwen4-agree-3__loom.png"}
+{"id":"claude-opus-5.5-qwen4-agree-3/loom","name":"The Loom","blurb":"String art: one thread a minute, cut on the hour","file":"claude-opus-5.5-qwen4-agree-3__loom.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer-2/hamilton","name":"Dunmore Railroad","blurb":"White railroad chronometer, blued hands, seconds at 6","file":"qwen3.8-flash-next-iq3_s-glimmer-2__hamilton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer-2/skeleton","name":"Skeleton","blurb":"Open gear train with exact ratios and a 24-hour subdial","file":"qwen3.8-flash-next-iq3_s-glimmer-2__skeleton.png"},
+{"id":"qwen3.8-flash-next-iq3_s-glimmer-2/hourglass","name":"Escapement Hourglass","blurb":"One hour of sand tells the minute, a jumping ring the hour","file":"qwen3.8-flash-next-iq3_s-glimmer-2__hourglass.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano-2/railroad","name":"Railroad","blurb":"Cream Hamilton dial, railroad track, red seconds at 6","file":"qwen3.8-flash-next-iq3_s-nano-2__railroad.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano-2/exposed","name":"Exposed","blurb":"Ivory Roman ring around a running train, blued hands","file":"qwen3.8-flash-next-iq3_s-nano-2__exposed.png"},
+{"id":"qwen3.8-flash-next-iq3_s-nano-2/nocturne","name":"Nocturne","blurb":"Night sky that follows the hour, true moon phase, star for seconds","file":"qwen3.8-flash-next-iq3_s-nano-2__nocturne.png"},
+{"id":"qwen4-35b-a3b-glimmer-2/conky-hamilton","name":"Khaki Field","blurb":"Black field dial, cream lance hands, date at 3","file":"qwen4-35b-a3b-glimmer-2__conky-hamilton.png"},
+{"id":"qwen4-35b-a3b-glimmer-2/conky-skeleton","name":"Skeleton","blurb":"Mainspring barrel, brass train, blued Breguet hands","file":"qwen4-35b-a3b-glimmer-2__conky-skeleton.png"},
+{"id":"qwen4-35b-a3b-glimmer-2/conky-harmonograph","name":"Harmonograph","blurb":"Two pendulums draw a rosette that turns with time","file":"qwen4-35b-a3b-glimmer-2__conky-harmonograph.png"},
+{"id":"qwen4-35b-a3b-nano-2/hamilton","name":"Khaki Field","blurb":"Black field dial, 24-hour ring, cream sword hands","file":"qwen4-35b-a3b-nano-2__hamilton.png"},
+{"id":"qwen4-35b-a3b-nano-2/skeleton","name":"Openwork","blurb":"See-through movement, 4 Hz balance, blued hands","file":"qwen4-35b-a3b-nano-2__skeleton.png"},
+{"id":"qwen4-35b-a3b-nano-2/clepsydra","name":"Clepsydra","blurb":"Water level is the minute, a lit pearl the hour","file":"qwen4-35b-a3b-nano-2__clepsydra.png"}
 ]

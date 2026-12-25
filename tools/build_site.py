@@ -283,6 +283,30 @@ BLURB = {
         "Steel bridges over a gilt going train whose gear ratios are checked when it loads, a 4 Hz balance and sub-seconds, under Roman quarters.",
     "qwen3.8-flash-next-iq3_s-glimmer/chart":
         "A polar plot: the minute is the angle and the hour is the distance from the centre, one ring per hour, with the seconds ticking round the rim.",
+    "qwen3.8-flash-next-iq3_s-glimmer-2/hamilton":
+        "A white railroad chronometer on a strap, under an invented name: bold black numerals, blued hands, a railroad minute track and small seconds at 6.",
+    "qwen3.8-flash-next-iq3_s-glimmer-2/skeleton":
+        "An open movement whose gear ratios and meshing are checked by its own tests: barrel, train, escape wheel and balance, with a 24-hour subdial.",
+    "qwen3.8-flash-next-iq3_s-glimmer-2/hourglass":
+        "One hour of sand in a wooden frame: its level gives the minute, a small dial at the lower left the hour, and a pendulum swings beneath a strip that counts the seconds.",
+    "qwen3.8-flash-next-iq3_s-nano-2/railroad":
+        "A cream Hamilton dial with a railroad track, black numerals, an italic signature and a red small seconds hand at 6.",
+    "qwen3.8-flash-next-iq3_s-nano-2/exposed":
+        "An ivory ring of Roman numerals around a small running gear train and balance, under blued open hands.",
+    "qwen3.8-flash-next-iq3_s-nano-2/nocturne":
+        "A sky that lightens and darkens with the real hour, with the moon at its true phase and a gold star trailing round the rim for the seconds.",
+    "qwen4-35b-a3b-glimmer-2/conky-hamilton":
+        "A black field dial in a steel case: cream numerals, slim lance hands, a date window at 3 and an orange small seconds hand at 6.",
+    "qwen4-35b-a3b-glimmer-2/conky-skeleton":
+        "A gilt mainspring barrel, a brass train and a large balance set out on black, under thin blued Breguet hands.",
+    "qwen4-35b-a3b-glimmer-2/conky-harmonograph":
+        "Two simulated pendulums draw a looping trace that turns and fades. Short batons give the hour and minute, and a comet-tipped hand the seconds.",
+    "qwen4-35b-a3b-nano-2/hamilton":
+        "A dark field dial with white numerals, an inner 24-hour ring, cream sword hands and a sweeping seconds hand.",
+    "qwen4-35b-a3b-nano-2/skeleton":
+        "A see-through movement: brass wheels, a steel escape wheel and a 4 Hz balance between two bridges, under blued open hands.",
+    "qwen4-35b-a3b-nano-2/clepsydra":
+        "A water clock with no hands: the level in the vessel gives the minute on the scale beside it, a lit pearl on the ring marks the hour, and the tick ring counts the seconds.",
     "qwen4-35b-a3b-q4e/hamilton":
         "A Hamilton Khaki Field: matte black dial, bold white Arabic numerals, a railroad track, a date window at 3 and cream sword hands with radium lume.",
     "qwen4-35b-a3b-q4e/skeleton":
@@ -375,6 +399,14 @@ GROUP_NOTE = {
         "the host's whole proposal and asking what its own version did better in every part it gave up. Glimmer's ideas still set most "
         "bases (the Orbital is Glimmer's); Qwen4 carried one of its own strengths into each, settled the sizes, the wordmark and the "
         "balance's motion, and wrote every file. Passed in 48 minutes with one nudge.",
+    "qwen3.8-flash-next-iq3_s-glimmer-2":
+        "Qwen3.8 Flash-Next IQ3_S hosting Muse Glimmer 1.5 in agree mode again, on the night of 2026-12-24, now with blind picks: each side chose between the two proposals before seeing the other's choice. They matched on 4 of 9 questions and argued out the rest. The hourglass was Flash-Next's idea, and Glimmer gave up its own for it. Flash-Next wrote every file and finished from one set of step-by-step instructions.",
+    "qwen3.8-flash-next-iq3_s-nano-2":
+        "Qwen3.8 Flash-Next IQ3_S hosting Mistral 5 Nano again, on 2026-12-25, with blind picks. They matched on 2 of 5 questions: Nano's ivory ring and Flash-Next's Nocturne. Flash-Next tested drawing before it built anything, so these are cairo faces, not the braille of its first run with Nano. It wrote every file and passed on its own after one nudge.",
+    "qwen4-35b-a3b-glimmer-2":
+        "Qwen4 35B-A3B hosting Muse Glimmer 1.5 a third time, on 2026-12-25, with blind picks. They matched on 4 of 9 questions, and on 4 of the 5 splits each had voted for the other's version. The Harmonograph was Qwen4's idea. Qwen4 wrote every file and passed on its own after one nudge.",
+    "qwen4-35b-a3b-nano-2":
+        "Qwen4 35B-A3B hosting Mistral 5 Nano a third time, on 2026-12-25, with blind picks. They matched on 3 of 8 questions. Clepsydra was Qwen4's idea, chosen over Nano's; drawing all three in one window was Nano's. Qwen4 wrote every file and passed in one turn with no nudge.",
 }
 
 
