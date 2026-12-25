@@ -48,7 +48,8 @@ a local model. In `claude-opus-5.5-with-qwen4` they worked as a pair: Opus led a
 clocks, Qwen4 wrote the skeleton's gear mathematics and sent patches. In
 `claude-opus-5.5-qwen4-agree` they signed one plan first, then Opus wrote the code and Qwen4
 reviewed it. Each counts as its own maker, and the note under its heading (`GROUP_NOTE` in
-`tools/build_site.py`) says who did what.
+`tools/build_site.py`) says who did what. The heading itself comes from `SET_NAME` there; add a
+line for each new set.
 
 The agreed pairing was run again on 2026-12-19 and 2026-12-22 (`claude-opus-5.5-qwen4-agree-2` and
 `-3`). In the last one each model picked between the two proposals blind, before seeing the

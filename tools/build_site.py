@@ -410,6 +410,69 @@ GROUP_NOTE = {
 }
 
 
+# The heading over each set. The folder name stays beside it in small print; a
+# set with no entry here falls back to its folder name, and main() says so.
+SET_NAME = {
+    "claude-fable-5.2": "Claude Fable 5.2",
+    "claude-haiku-5.5": "Claude Haiku 5.5",
+    "claude-opus-4.8": "Claude Opus 4.8",
+    "claude-opus-5": "Claude Opus 5",
+    "claude-opus-5.5": "Claude Opus 5.5",
+    "claude-opus-5.5-luna-agree": "Claude Opus 5.5 + GPT-6 Luna, agreed",
+    "claude-opus-5.5-qwen4-agree": "Claude Opus 5.5 + Qwen4 35B, agreed (Dec 15)",
+    "claude-opus-5.5-qwen4-agree-2": "Claude Opus 5.5 + Qwen4 35B, agreed (Dec 19)",
+    "claude-opus-5.5-qwen4-agree-3": "Claude Opus 5.5 + Qwen4 35B, agreed (blind picks)",
+    "claude-opus-5.5-sonnet-5.6-agree": "Claude Opus 5.5 + Sonnet 5.6, agreed",
+    "claude-opus-5.5-sonnet-5.6-agree-2": "Claude Opus 5.5 + Sonnet 5.6, agreed (blind picks)",
+    "claude-opus-5.5-with-qwen4": "Claude Opus 5.5 with Qwen4 35B, pair work",
+    "claude-opus-5.6": "Claude Opus 5.6",
+    "claude-sonnet-5": "Claude Sonnet 5",
+    "claude-sonnet-5.5": "Claude Sonnet 5.5",
+    "claude-sonnet-5.6": "Claude Sonnet 5.6",
+    "devstral-small-2-24b": "Devstral Small 2 24B",
+    "glm-4.7-flash": "GLM-4.7-Flash",
+    "gpt-5.6-luna": "GPT-5.6 Luna",
+    "gpt-5.6-sol": "GPT-5.6 Sol",
+    "gpt-5.6-terra": "GPT-5.6 Terra",
+    "gpt-6-astra": "GPT-6 Astra",
+    "gpt-6-luna": "GPT-6 Luna",
+    "gpt-6-sol": "GPT-6 Sol",
+    "gpt-6.1-sol": "GPT-6.1 Sol",
+    "gpt-6.1-terra": "GPT-6.1 Terra",
+    "gpt-6.2-astra": "GPT-6.2 Astra",
+    "gpt-6.2-sol": "GPT-6.2 Sol",
+    "inkling-2-mini": "Inkling 2 Mini",
+    "kolibri-1": "Kolibri-1",
+    "ling-3.0-flash-ad-iq3_m": "Ling 3.0 Flash",
+    "ling-3.2-air": "Ling-3.2-air",
+    "mistral-5-nano": "Mistral 5 Nano",
+    "muse-glimmer-1.5-30b": "Muse Glimmer 1.5 30B",
+    "nemotron-3.5-bolt": "Nemotron 3.5 Bolt",
+    "qwen3.6-27b-abliterated": "Qwen3.6 27B abliterated",
+    "qwen3.6-35b-a3b": "Qwen3.6 35B",
+    "qwen3.8-27b-q4": "Qwen3.8 27B (Q4)",
+    "qwen3.8-27b-q4-128k": "Qwen3.8 27B (Q4, 128k context)",
+    "qwen3.8-27b-q6-mtp": "Qwen3.8 27B (Q6, MTP)",
+    "qwen3.8-flash-next-iq2xxs": "Qwen3.8 Flash-Next (IQ2_XXS)",
+    "qwen3.8-flash-next-iq3_s-glimmer": "Qwen3.8 Flash-Next + Muse Glimmer 1.5, agreed",
+    "qwen3.8-flash-next-iq3_s-glimmer-2": "Qwen3.8 Flash-Next + Muse Glimmer 1.5, agreed (blind picks)",
+    "qwen3.8-flash-next-iq3_s-nano": "Qwen3.8 Flash-Next + Mistral 5 Nano, agreed",
+    "qwen3.8-flash-next-iq3_s-nano-2": "Qwen3.8 Flash-Next + Mistral 5 Nano, agreed (blind picks)",
+    "qwen3.8-flash-next-iq3s": "Qwen3.8 Flash-Next (IQ3_S)",
+    "qwen4-35b-a3b": "Qwen4 35B",
+    "qwen4-35b-a3b-glimmer": "Qwen4 35B + Muse Glimmer 1.5, agreed (rerun)",
+    "qwen4-35b-a3b-glimmer-2": "Qwen4 35B + Muse Glimmer 1.5, agreed (blind picks)",
+    "qwen4-35b-a3b-glimmer-mg": "Qwen4 35B + Muse Glimmer 1.5, agreed",
+    "qwen4-35b-a3b-ling": "Qwen4 35B + Ling-3.2-air, agreed",
+    "qwen4-35b-a3b-nano": "Qwen4 35B + Mistral 5 Nano, agreed (Dec 19)",
+    "qwen4-35b-a3b-nano-2": "Qwen4 35B + Mistral 5 Nano, agreed (blind picks)",
+    "qwen4-35b-a3b-nano-m5n": "Qwen4 35B + Mistral 5 Nano, agreed (Dec 20)",
+    "qwen4-35b-a3b-q4e": "Qwen4 35B (q4e engine)",
+    "qwen4-35b-a3b-strata": "Qwen4 35B (Strata engine)",
+    "unknown": "Maker unknown",
+}
+
+
 def credit_of(dial_id: str):
     """Which co-authored set a dial belongs to, or None."""
     for key, s in PLANERS.items():
@@ -490,10 +553,11 @@ def main() -> None:
         note = credit_line(r["id"]) if credit else ""
         badge = '<span class="badge">co-authored</span>' if credit else ""
         plain = credit_plain(r["id"])
-        text = html.escape(f"{r['name']} {model} {r['slug']} {r['blurb']} {plain}".lower())
+        text = html.escape(f"{r['name']} {SET_NAME.get(model, model)} {model} {r['slug']} {r['blurb']} {plain}".lower())
         return f"""      <figure class="card" tabindex="0"
           data-img="assets/img/{html.escape(r['file'])}"
           data-name="{cap}" data-model="{html.escape(model)}"
+          data-maker="{html.escape(SET_NAME.get(model, model))}"
           data-credit="{html.escape(plain)}" data-text="{text}">
         <div class="matte">{badge}<img src="assets/img/{html.escape(r['file'])}"
              alt="{cap}, an analogue clock face" loading="lazy" width="640" height="640"></div>
@@ -530,6 +594,9 @@ def main() -> None:
             f'<span class="model-n">{n_shared} co-authored</span></h2>\n'
             + "\n".join(blocks) + "\n  </section>")
 
+    for model in groups:
+        if model not in SET_NAME:
+            print(f"no SET_NAME for {model}: its heading is the folder name")
     for model, items in groups.items():
         extra = ""
         n_shared_in = sum(1 for v in shared.values() for r in v if r["model"] == model)
@@ -538,7 +605,8 @@ def main() -> None:
                      f'listed above</span>')
         head = (
             f'<h2 class="model" id="m-{html.escape(model)}">'
-            f'<span class="model-name">{html.escape(model)}</span>'
+            f'<span class="model-name">{html.escape(SET_NAME.get(model, model))}</span>'
+            f'<code class="model-dir">{html.escape(model)}</code>'
             f'{extra}<span class="model-n">{len(items)}</span></h2>'
         )
         if model in GROUP_NOTE:
@@ -602,7 +670,8 @@ TEMPLATE = r"""<!doctype html>
   main{max-width:1320px;margin:0 auto;padding:8px 24px 64px}
   .group{margin-top:38px}
   .model{display:flex;align-items:baseline;gap:12px;margin:0 0 16px;font-weight:600;
-         font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+         font-size:16px;letter-spacing:.02em;flex-wrap:wrap;color:var(--accent)}
+  .model-dir{color:#6b747d;font-family:var(--mono);font-size:11px;font-weight:400;letter-spacing:0}
   .model::after{content:"";flex:1;height:1px;background:var(--line)}
   .model-n{color:var(--muted);letter-spacing:.06em;font-size:12px}
   .grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
@@ -761,7 +830,7 @@ function view(k){
   const c=order[i];
   big.src=c.dataset.img;
   big.alt=c.dataset.name+', enlarged';
-  const who=c.dataset.credit||c.dataset.model;
+  const who=c.dataset.credit||c.dataset.maker;
   cap.innerHTML=`<b>${c.dataset.name}</b>${who} · ${i+1} of ${order.length}`;
 }
 function open(c){
